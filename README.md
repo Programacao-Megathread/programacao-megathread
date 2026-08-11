@@ -3,4 +3,4 @@ megathread de programação
 
 
 status: feat: add ideia doc 
-v1.01
+# v1.01
