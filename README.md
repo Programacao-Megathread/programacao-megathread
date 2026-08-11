@@ -4,16 +4,16 @@
 
 # <img src="assets/logo-dark.png" width="30px"> Programação Megathread
 
-> A Programação Megathread é um mapa curado da internet para programação, construído por desenvolvedores para ajudar você a encontrar recursos realmente bons sem precisar vasculhar a internet inteira.
-
 ![banner](assets/banner-github-members.png)
+
+<br>
 
 ## O que é
 A Programação Megathread é uma comunidade dedicada a **descobrir, avaliar, selecionar, organizar e manter atualizados** os melhores recursos disponíveis na internet para aprender programação.
 
 ## Por que existe
 
-Informação não falta — falta saber o que vale. A Megathread preserva o conhecimento que desenvolvedores acumularam ao longo de anos e que nenhuma IA ou buscador consegue mapear sozinho.
+A Megathread preserva o conhecimento que desenvolvedores acumularam ao longo de anos e que nenhuma IA ou buscador consegue mapear sozinho.
 
 ## Submetendo um recurso
 
@@ -52,6 +52,8 @@ Você pode submeter recursos ou dar feedback no nosso [servidor do Discord](http
   </a>
 </p>
 
+<br>
+
 ## Wiki
 
 Você pode clicar no botão de **Feedback** (no cabeçalho de cada seção da wiki) para enviar um link ou sugestão. Não é necessário criar conta.
@@ -63,8 +65,12 @@ Você também pode abrir uma [issue](../../issues) na página do repositório.
 > [!CAUTION]
 > Não abra um Pull Request sem antes passar pelo Discord. Ele será fechado sem explicação. Podemos optar por não adicionar o recurso submetido caso não seja adequado.
 
+<br>
+
 ## Status
 
 `v1.01` — em desenvolvimento ativo.
 
-🇧🇷 BRAZIL
+<br>
+
+_🇧🇷 BRAZIL_
